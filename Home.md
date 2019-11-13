@@ -1,9 +1,3 @@
-
-
-
-
-*EN*
-
 This project is a predefined base structure with all files and configured tasks for creating a web site/page.
 
 ## Technologies
@@ -26,28 +20,3 @@ This project is a predefined base structure with all files and configured tasks 
 - Migrate to WebPack
 - Add feature to add new pug pages and scss files via Terminal
 - Convert project to GBP-CLI
-
-
-*RU*
-
-Проект представляет собой предопределённую базовую структуру со всеми необходимыми файлами и настроенными процессами для создания web-проекта.
-
-## Технологии
-
-- Для HTML используется препроцессор **[Pug](https://pugjs.org/api/getting-started.html)** (*Jade*)
-- Для CSS используется препроцессор **[Sass](https://sass-scss.ru/)** (*Scss*)
-- Для транспиляции в JavaScript используется **[TypeScript](http://www.typescriptlang.org/index.html)**.
-- Подключена библиотека **Modernizr** (необходимые проверки, модули настраиваются в файле `modernizr-config.json`)
-> Для выбора настроек: https://modernizr.com/download?setclasses
-
-- Подключен **[normalize.css](https://necolas.github.io/normalize.css/)** (его SCSS версия)
-
-> Настройка путей для gulp тасков в файле `project.config.json`
-> Gulp таски вынесены в отдельный каталог `./gulp/`. В основном `gulpfile.babel.js` настраиваются только основные таски для работы с проектом
-
-## TODO
-
-> 3.0.0
-
-- Перейти на WebPack
-- Добавить возможность создания страниц и scss файлов через консоль
